@@ -1,0 +1,62 @@
+:root {
+  --uni-primary: #0d3b66;
+  --uni-secondary: #1d6fa5;
+  --uni-accent: #f4a261;
+  --uni-bg: #f4f7fa;
+  --uni-card-shadow: 0 4px 14px rgba(13, 59, 102, 0.08);
+}
+
+body {
+  background-color: var(--uni-bg);
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+.navbar-uni {
+  background: linear-gradient(135deg, #0d3b66 0%, #1d6fa5 100%);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.card-uni {
+  border: none;
+  border-radius: 12px;
+  box-shadow: var(--uni-card-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-uni:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(13, 59, 102, 0.14);
+}
+
+.stat-card {
+  border-left: 5px solid var(--uni-primary);
+  border-radius: 10px;
+}
+
+.badge-tipo-Conferencia {
+  background-color: #0d3b66;
+  color: #fff;
+}
+
+.badge-tipo-Taller {
+  background-color: #2a9d8f;
+  color: #fff;
+}
+
+.badge-tipo-Seminario {
+  background-color: #e76f51;
+  color: #fff;
+}
+
+.badge-tipo-Evento {
+  background-color: #6c757d;
+  color: #fff;
+}
+
+.footer-uni {
+  background-color: #0d3b66;
+  color: #e2e8f0;
+  margin-top: auto;
+}
